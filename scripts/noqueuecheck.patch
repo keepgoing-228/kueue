@@ -1,0 +1,14 @@
+diff --git a/pkg/scheduler/refill.go b/pkg/scheduler/refill.go
+index 16f65e885..6cfcffc82 100644
+--- a/pkg/scheduler/refill.go
++++ b/pkg/scheduler/refill.go
+@@ -156,9 +156,6 @@ func (r *refillPass) tryRefill(ctx context.Context, e *entry) (refillStopReason,
+ 		return refillStopNoFreeCapacity, nil
+ 	}
+ 	if r.budget <= 0 {
+-		if !r.scheduler.queues.HasQueuedWorkloads(e.ClusterQueue) {
+-			return refillStopQueueEmpty, nil
+-		}
+ 		return refillStopBudget, nil
+ 	}
+ 	wl := r.scheduler.queues.PopFrom(e.ClusterQueue)
