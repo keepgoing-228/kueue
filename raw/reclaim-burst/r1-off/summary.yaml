@@ -1,0 +1,25 @@
+clusterQueueClasses:
+  borrower:
+    cpuAverageUsage: 1130682
+    cpuUsed: 118547576000
+    firstEventTime: "2026-12-25T00:44:21.290655641+08:00"
+    lastEventTime: "2026-12-25T00:46:06.137427908+08:00"
+    nominalQuota: 1000000
+  reclaimer:
+    cpuAverageUsage: 809847
+    cpuUsed: 68713170000
+    firstEventTime: "2026-12-25T00:44:21.290652161+08:00"
+    lastEventTime: "2026-12-25T00:45:46.138263792+08:00"
+    nominalQuota: 1000000
+droppedWorkloadEvents: 0
+workloadClasses:
+  borrowed:
+    averageTimeToAdmissionMs: 49641
+    averageTimeToFinishMs: 52766
+    count: 7500
+    totalEvictions: 1419
+  reclaim:
+    averageTimeToAdmissionMs: 31680
+    averageTimeToFinishMs: 34739
+    count: 10000
+    totalEvictions: 76

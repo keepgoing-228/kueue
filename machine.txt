@@ -1,0 +1,10 @@
+commit: 31305a3ae571296642b78c75d624e3531cefda9b
+go: go version go1.27.0 linux/amd64
+CPU(s):                                  192
+Model name:                              AMD Ryzen Threadripper PRO 7995WX 96-Cores
+Thread(s) per core:                      2
+Socket(s):                               1
+CPU(s) scaling MHz:                      52%
+               total        used        free      shared  buff/cache   available
+Mem:             282         193           7           2          87          89
+7.0.0-28-generic

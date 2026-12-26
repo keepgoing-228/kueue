@@ -1,0 +1,47 @@
+clusterQueueClasses:
+  early:
+    cpuAverageUsage: 364675
+    cpuUsed: 31736216000
+    firstEventTime: "2026-12-19T16:28:20.348053564+08:00"
+    lastEventTime: "2026-12-19T16:29:47.374454604+08:00"
+    nominalQuota: 200000
+  wave1:
+    cpuAverageUsage: 515798
+    cpuUsed: 37481016000
+    firstEventTime: "2026-12-19T16:28:20.348179884+08:00"
+    lastEventTime: "2026-12-19T16:29:33.014236293+08:00"
+    nominalQuota: 600000
+  wave2:
+    cpuAverageUsage: 479561
+    cpuUsed: 37259996000
+    firstEventTime: "2026-12-19T16:28:20.335699204+08:00"
+    lastEventTime: "2026-12-19T16:29:38.032043471+08:00"
+    nominalQuota: 600000
+  wave3:
+    cpuAverageUsage: 492408
+    cpuUsed: 39142016000
+    firstEventTime: "2026-12-19T16:28:20.335704464+08:00"
+    lastEventTime: "2026-12-19T16:29:39.827433541+08:00"
+    nominalQuota: 600000
+droppedWorkloadEvents: 0
+workloadClasses:
+  early:
+    averageTimeToAdmissionMs: 44530
+    averageTimeToFinishMs: 47576
+    count: 2500
+    totalEvictions: 616
+  wave1:
+    averageTimeToAdmissionMs: 29511
+    averageTimeToFinishMs: 31591
+    count: 4500
+    totalEvictions: 701
+  wave2:
+    averageTimeToAdmissionMs: 31060
+    averageTimeToFinishMs: 33105
+    count: 4500
+    totalEvictions: 533
+  wave3:
+    averageTimeToAdmissionMs: 32156
+    averageTimeToFinishMs: 34178
+    count: 4500
+    totalEvictions: 939
