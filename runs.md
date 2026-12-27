@@ -16,4 +16,6 @@ Raw results for kubernetes-sigs/kueue issue 21055.
 Each run folder has `summary.yaml`, `cqStates.csv`, `minimalkueue.stats.yaml` and a gzipped `wlStates.csv`, as written by the harness.
 Each group folder has `progress.log` (start and end time, exit code, load average, and for `reclaim-burst` and `high-priority-burst` a CPU calibration from `scripts/calib.py`: single process / 16 processes, in seconds), `summary.json` (per-run numbers from the last metrics scrape) and `tails.json` (cycles above each histogram bucket boundary).
 
+`scripts/refill-evict.py <minimalkueue.err.log>` classifies the evictions of a `reclaim-burst` V(3) run by whether the evicted admission was a refill and whether it left the ClusterQueue above its nominal quota.
+
 The scripts refer to the scenarios by their working names (`fair-sharing-preemption`, and a `scenarios` / `scenarios-v2` folder for the configs). The metrics dumps and logs are not included because of their size.
