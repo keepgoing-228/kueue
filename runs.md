@@ -12,6 +12,8 @@ Raw results for kubernetes-sigs/kueue issue 21055.
 | `raw/fair-sharing` | `configs/preemption-fair-sharing` | `r{1..5}-{off,on}`, `v3-{off,on}` |
 | `raw/high-priority-burst` | `configs/preemption-high-priority-burst` | `r{1..10}-{off,on}`, `v3-{off,on}` |
 | `raw/fair-sharing-budget-sweep` | `configs/preemption-fair-sharing` | `r{1..5}-b{0,2,4,8}` |
+| `raw/reclaim-burst-noborrow` | `configs/experiments/reclaim-burst-noborrow`: `borrowingLimit: 0` for the reclaimers | `r{1..5}-{off,on}`, `v3-{off,on}`, on PR 21681 at `1c997960b` |
+| `raw/high-priority-burst-noborrow` | `configs/experiments/high-priority-burst-noborrow`: `borrowingLimit: 0` | `r{1..5}-{off,on}`, `v3-{off,on}`, on PR 21681 at `1c997960b` |
 
 Each run folder has `summary.yaml`, `cqStates.csv`, `minimalkueue.stats.yaml` and a gzipped `wlStates.csv`, as written by the harness.
 Each group folder has `progress.log` (start and end time, exit code, load average, and for `reclaim-burst` and `high-priority-burst` a CPU calibration from `scripts/calib.py`: single process / 16 processes, in seconds), `summary.json` (per-run numbers from the last metrics scrape) and `tails.json` (cycles above each histogram bucket boundary).
