@@ -1,0 +1,24 @@
+clusterQueueClasses:
+  cq:
+    cpuAverageUsage: 11567991
+    cpuUsed: 1057152462000
+    firstEventTime: "2026-12-29T01:11:22.879493551+08:00"
+    lastEventTime: "2026-12-29T01:12:54.26579865+08:00"
+    nominalQuota: 20000000
+droppedWorkloadEvents: 0
+workloadClasses:
+  large:
+    averageTimeToAdmissionMs: 11120
+    averageTimeToFinishMs: 17106
+    count: 4000
+    totalEvictions: 0
+  medium:
+    averageTimeToAdmissionMs: 28341
+    averageTimeToFinishMs: 32987
+    count: 11000
+    totalEvictions: 405
+  small:
+    averageTimeToAdmissionMs: 30643
+    averageTimeToFinishMs: 40020
+    count: 35000
+    totalEvictions: 0

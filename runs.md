@@ -14,6 +14,7 @@ Raw results for the `FairSharingRefill` scheduling-cost validation in kubernetes
 | `raw/large-scale-sweep` | `configs/large-scale` | `t{1..3}-{off,0,2,4,8,64}`: timing runs, logs off. `v3-*`: one V(3) run per setting |
 | `raw/large-scale-long` | `configs/large-scale-long` (in this branch): `configs/large-scale` with runtimes of 3 / 4 / 6 s | `t{1..3}-{off,0,8}`: timing runs, logs off. `v3-*`: one V(3) run per setting |
 | `raw/large-scale-long-noqueuecheck` | same | `t{1..3}-0`: budget 0 on a build with `scripts/noqueuecheck.patch` applied |
+| `raw/large-scale-long-fix` | same | `t{1..5}-{off,0,8}`: timing runs, logs off, on the fix for issue 21671 (PR 21681 at `1c997960b`), `scripts/run-fix.sh` |
 
 `off` is Fair Sharing without refill. `on` is refill with the default budget (8). A number is the refill budget.
 
