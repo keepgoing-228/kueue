@@ -12,6 +12,7 @@ Raw results for kubernetes-sigs/kueue issue 21055.
 | `raw/fair-sharing` | `configs/preemption-fair-sharing` | `r{1..5}-{off,on}`, `v3-{off,on}` |
 | `raw/high-priority-burst` | `configs/preemption-high-priority-burst` | `r{1..10}-{off,on}`, `v3-{off,on}` |
 | `raw/fair-sharing-budget-sweep` | `configs/preemption-fair-sharing` | `r{1..5}-b{0,2,4,8}` |
+| `raw/reclaim-burst-fix` | `configs/preemption-reclaim-burst`, unchanged | `r{1..5}-{off,on}`, on PR 21681 at `1c997960b` |
 | `raw/reclaim-burst-noborrow` | `configs/experiments/reclaim-burst-noborrow`: `borrowingLimit: 0` for the reclaimers | `r{1..5}-{off,on}`, `v3-{off,on}`, on PR 21681 at `1c997960b` |
 | `raw/high-priority-burst-noborrow` | `configs/experiments/high-priority-burst-noborrow`: `borrowingLimit: 0` | `r{1..5}-{off,on}`, `v3-{off,on}`, on PR 21681 at `1c997960b` |
 
