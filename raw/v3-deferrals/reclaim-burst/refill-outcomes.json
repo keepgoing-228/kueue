@@ -1,0 +1,12 @@
+{
+ "refilled attempts": {
+  "admitted": 4642,
+  "skipped: Workload no longer fits after processing another workload": 907,
+  "deferred (not Fit)": 13
+ },
+ "refill stop reasons": {
+  "BudgetExhausted": 11464,
+  "NoFreeCapacity": 1721,
+  "QueueEmpty": 387
+ }
+}

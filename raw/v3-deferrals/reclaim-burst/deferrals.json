@@ -1,0 +1,104 @@
+{
+ "cycles": 1385,
+ "refills": 5562,
+ "refills by class": {
+  "borrowed": 3181,
+  "reclaim": 2381
+ },
+ "refill stops after an admission": 13572,
+ "refilled attempts admitted in the same cycle": 4642,
+ "deferrals": 13,
+ "deferrals by mode": {
+  "Preempt": 13
+ },
+ "deferrals by class and mode": {
+  "borrowed/Preempt": 13
+ },
+ "distinct Workloads deferred": 13,
+ "deferred refilled attempts: next attempt": {
+  "count": 13,
+  "deferrals with no later attempt": 0,
+  "cycles until next attempt": {
+   "1": 13
+  },
+  "cycles until next attempt (summary)": {
+   "median": 1,
+   "p90": 1,
+   "max": 1
+  },
+  "seconds until next attempt (summary)": {
+   "median": 0.03,
+   "p90": 0.066,
+   "max": 0.204
+  },
+  "next attempt entered the cycle as": {
+   "popped as a queue head": 13
+  },
+  "outcome of next attempt": {
+   "pending: couldn't assign flavors to pod set main: insufficient unused quota for cpu in flavor rf, N": 9,
+   "skipped: Workload no longer fits after processing another workload": 2,
+   "admitted": 2
+  },
+  "outcome of next attempt by deferral mode": {
+   "Preempt": {
+    "pending: couldn't assign flavors to pod set main: insufficient unused quota for cpu in flavor rf, N": 9,
+    "skipped: Workload no longer fits after processing another workload": 2,
+    "admitted": 2
+   }
+  },
+  "cycles from deferral to admission (summary)": {
+   "median": 14,
+   "p90": 23,
+   "max": 32
+  },
+  "deferrals followed by an admission": 13
+ },
+ "refilled attempts skipped without a deferral: next attempt": {
+  "count": 907,
+  "deferrals with no later attempt": 0,
+  "cycles until next attempt": {
+   "1": 895,
+   "2": 1,
+   "3": 2,
+   "4-5": 3,
+   "6-10": 1,
+   ">50": 5
+  },
+  "cycles until next attempt (summary)": {
+   "median": 1,
+   "p90": 1,
+   "max": 301
+  },
+  "seconds until next attempt (summary)": {
+   "median": 0.043,
+   "p90": 0.136,
+   "max": 18.78
+  },
+  "next attempt entered the cycle as": {
+   "refilled again": 3,
+   "popped as a queue head": 904
+  },
+  "outcome of next attempt": {
+   "admitted": 73,
+   "pending: couldn't assign flavors to pod set main: insufficient unused quota for cpu in flavor rf, N": 230,
+   "pending: Workload has overlapping preemption targets with another workload, but will fit after thes": 221,
+   "issued preemptions": 288,
+   "skipped: Workload no longer fits after processing another workload": 95
+  },
+  "outcome of next attempt by deferral mode": {
+   "skipped": {
+    "admitted": 73,
+    "pending: couldn't assign flavors to pod set main: insufficient unused quota for cpu in flavor rf, N": 230,
+    "pending: Workload has overlapping preemption targets with another workload, but will fit after thes": 221,
+    "issued preemptions": 288,
+    "skipped: Workload no longer fits after processing another workload": 95
+   }
+  },
+  "cycles from deferral to admission (summary)": {
+   "median": 3,
+   "p90": 23,
+   "max": 301
+  },
+  "deferrals followed by an admission": 907
+ }
+}

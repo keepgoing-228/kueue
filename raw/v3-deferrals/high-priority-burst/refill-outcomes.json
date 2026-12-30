@@ -1,0 +1,11 @@
+{
+ "refilled attempts": {
+  "admitted": 6235,
+  "deferred (not Fit)": 16
+ },
+ "refill stop reasons": {
+  "BudgetExhausted": 13898,
+  "QueueEmpty": 815,
+  "NoFreeCapacity": 3827
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "cycles": 1015,
+ "refills": 5645,
+ "refills by class": {
+  "early": 1530,
+  "wave1": 1753,
+  "wave2": 1129,
+  "wave3": 1233
+ },
+ "refill stops after an admission": 13026,
+ "refilled attempts admitted in the same cycle": 4229,
+ "deferrals": 0,
+ "deferrals by mode": {},
+ "deferrals by class and mode": {},
+ "distinct Workloads deferred": 0,
+ "deferred refilled attempts: next attempt": {
+  "count": 0,
+  "deferrals with no later attempt": 0,
+  "cycles until next attempt": {},
+  "cycles until next attempt (summary)": null,
+  "seconds until next attempt (summary)": {},
+  "next attempt entered the cycle as": {},
+  "outcome of next attempt": {},
+  "outcome of next attempt by deferral mode": {},
+  "cycles from deferral to admission (summary)": null,
+  "deferrals followed by an admission": 0
+ },
+ "refilled attempts skipped without a deferral: next attempt": {
+  "count": 1416,
+  "deferrals with no later attempt": 0,
+  "cycles until next attempt": {
+   "1": 1411,
+   "2": 3,
+   "4-5": 2
+  },
+  "cycles until next attempt (summary)": {
+   "median": 1.0,
+   "p90": 1,
+   "max": 5
+  },
+  "seconds until next attempt (summary)": {
+   "median": 0.11,
+   "p90": 0.21,
+   "max": 0.501
+  },
+  "next attempt entered the cycle as": {
+   "popped as a queue head": 1413,
+   "refilled again": 3
+  },
+  "outcome of next attempt": {
+   "pending: couldn't assign flavors to pod set main: insufficient unused quota for cpu in flavor rf, N": 492,
+   "admitted": 413,
+   "issued preemptions": 114,
+   "skipped: Workload no longer fits after processing another workload": 397
+  },
+  "outcome of next attempt by deferral mode": {
+   "skipped": {
+    "pending: couldn't assign flavors to pod set main: insufficient unused quota for cpu in flavor rf, N": 492,
+    "admitted": 413,
+    "issued preemptions": 114,
+    "skipped: Workload no longer fits after processing another workload": 397
+   }
+  },
+  "cycles from deferral to admission (summary)": {
+   "median": 4.0,
+   "p90": 18,
+   "max": 379
+  },
+  "deferrals followed by an admission": 1416
+ }
+}

@@ -1,0 +1,6 @@
+2026-12-30T17:51:22+08:00 start high-priority-burst load=2.30 2.02 2.02 cal=0.48/0.56
+2026-12-30T17:53:27+08:00 end   high-priority-burst exit=0 load=17.68 8.65 4.50 cal=0.47/0.58
+2026-12-30T17:53:28+08:00 start reclaim-burst load=17.68 8.65 4.50 cal=0.48/0.59
+2026-12-30T17:55:28+08:00 end   reclaim-burst exit=0 load=8.39 8.60 5.01 cal=0.47/0.58
+2026-12-30T17:55:29+08:00 start fair-sharing load=9.16 8.75 5.08 cal=0.48/0.58
+2026-12-30T17:57:11+08:00 end   fair-sharing exit=0 load=8.99 8.76 5.45 cal=0.53/0.55

@@ -1,0 +1,66 @@
+{
+ "cycles": 1320,
+ "refills": 6251,
+ "refills by class": {
+  "filler": 5880,
+  "high": 371
+ },
+ "refill stops after an admission": 18540,
+ "refilled attempts admitted in the same cycle": 6235,
+ "deferrals": 16,
+ "deferrals by mode": {
+  "Preempt": 16
+ },
+ "deferrals by class and mode": {
+  "high/Preempt": 16
+ },
+ "distinct Workloads deferred": 16,
+ "deferred refilled attempts: next attempt": {
+  "count": 16,
+  "deferrals with no later attempt": 0,
+  "cycles until next attempt": {
+   "1": 16
+  },
+  "cycles until next attempt (summary)": {
+   "median": 1.0,
+   "p90": 1,
+   "max": 1
+  },
+  "seconds until next attempt (summary)": {
+   "median": 0.284,
+   "p90": 0.591,
+   "max": 0.611
+  },
+  "next attempt entered the cycle as": {
+   "popped as a queue head": 16
+  },
+  "outcome of next attempt": {
+   "issued preemptions": 7,
+   "admitted": 9
+  },
+  "outcome of next attempt by deferral mode": {
+   "Preempt": {
+    "issued preemptions": 7,
+    "admitted": 9
+   }
+  },
+  "cycles from deferral to admission (summary)": {
+   "median": 1.0,
+   "p90": 2,
+   "max": 2
+  },
+  "deferrals followed by an admission": 16
+ },
+ "refilled attempts skipped without a deferral: next attempt": {
+  "count": 0,
+  "deferrals with no later attempt": 0,
+  "cycles until next attempt": {},
+  "cycles until next attempt (summary)": null,
+  "seconds until next attempt (summary)": {},
+  "next attempt entered the cycle as": {},
+  "outcome of next attempt": {},
+  "outcome of next attempt by deferral mode": {},
+  "cycles from deferral to admission (summary)": null,
+  "deferrals followed by an admission": 0
+ }
+}
